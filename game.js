@@ -15,7 +15,7 @@ document.addEventListener("keydown", (event) => {
 
     //console.log(pos);
     if (event.key.toLowerCase() === 'a') {
-        if (pos1.left > 0) {
+        if (pos1.left > 25) {
             svgRectPlayer1.setAttribute("transform", `translate(${-1 * player1Left} ${0})`);
             player1Left += leftRightMultiplier;
             player1Right -= leftRightMultiplier;
@@ -30,7 +30,7 @@ document.addEventListener("keydown", (event) => {
     }
 
     if (event.key === 'ArrowLeft') {
-        if (pos2.left > 0) {
+        if (pos2.left > 25) {
             svgRectPlayer2.setAttribute("transform", `translate(${-1 * player2Left} ${0})`);
             player2Left += leftRightMultiplier;
             player2Right -= leftRightMultiplier;
